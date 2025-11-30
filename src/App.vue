@@ -23,6 +23,8 @@
         <ul class="historial-lista" v-if="historial.length > 0">
           <li v-for="(valor, index) in historial" :key="index" class="historial-item">
             #{{ index + 1 }}: {{ valor }}
+
+            
           </li>
         </ul>
         <p v-else class="sin-historial">No hay registros aún</p>
